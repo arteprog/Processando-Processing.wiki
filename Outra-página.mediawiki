@@ -2,5 +2,6 @@
 
 === esta é com .mediawiki ===
 
-[[Teste página]]
-[[home]]
+- [[Teste página]]
+
+- [[home]]
