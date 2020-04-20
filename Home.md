@@ -1,5 +1,5 @@
-= Processando-Processing wiki! =
+# Processando-Processing wiki!
 
-== Media wiki é louco ==
+## Media wiki é louco
 
 [[Teste página]]
