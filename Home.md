@@ -2,4 +2,7 @@
 
 ## Media wiki é louco
 
-[[Teste página]]
+- [[Teste página]]
+
+- [[Outra página]]
+
