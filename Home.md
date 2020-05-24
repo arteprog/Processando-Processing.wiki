@@ -1,18 +1,18 @@
 # Processando-Processing 
 
-### Wiki para a versão em Português da referência do Processing
+### Wiki para a versão em Português da referência do Processing Java
 
-#### [index](index)
+   Em testes! Suas edições podem ser desmanchadas pelas primeiras conversões automáticas que estão senDo testadas.
+
+##### Páginas índice
+- [index](index)
 - [[index_ext]]
 - [[index_alpha]]
 - [[index_alpha_ext]]
 
-#### Exemplos
+##### Algumas páginas exemplo
 
 - [[screen]]
 - [[draw_]]
 
----
-
-Conteúdo baseado inicalmente na [tradução e adaptação para o Português do Brasil do professor Luiz Ernesto Merkle, ~2005](http://www.dainf.ct.utfpr.edu.br/~merkle/processing/reference/ptBR/index.html)
 
