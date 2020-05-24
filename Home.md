@@ -1,8 +1,8 @@
 # Processando-Processing 
 
-## Wiki para a versão em Português da referência do Processing
+### Wiki para a versão em Português da referência do Processing
 
-- [index](index.html) <- zoado ainda
+#### [index](index)
 - [[screen]]
 - [[draw_]]
 
