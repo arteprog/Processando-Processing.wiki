@@ -47,8 +47,10 @@ chamada  automaticamente e jamais deve ser chamada explicitamente.
 draw() {
   <font color="#996600">comandos</font>
 }
-            ```
-Parâmetros
+```
+
+#### Parâmetros
+
 comandos
 Uma sequëncia qualquer de comandos
 
