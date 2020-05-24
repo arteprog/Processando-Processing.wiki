@@ -17,6 +17,8 @@ printCamera();
 
 ```
 
+
+
 #### Descrição
 Imprime a matrix corrente na janela de texto.
 
@@ -38,3 +40,5 @@ Web & Applicações
 
 #### Relacionado
 [camera()](camera_)
+
+

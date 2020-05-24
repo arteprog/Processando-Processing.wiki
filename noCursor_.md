@@ -17,6 +17,8 @@ void draw()
 
 ```
 
+
+
 #### Descrição
 Esconde o cursor de vista.  Não irá funcionar quando o programa for executado em um navegador web.
 
@@ -38,3 +40,5 @@ Application
 
 #### Relacionado
 [cursor()](cursor_)
+
+

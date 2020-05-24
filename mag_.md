@@ -41,12 +41,21 @@ mag(a, b, c)
 Parâmetros
 a
 float ou int: primeiro valor<description>
+
+
+
 </description>
 b
 float ou int: segundo valor<description>
+
+
+
 </description>
 c
 float ou int: terceiro valor<description>
+
+
+
 </description>
 
 #### Retorno
@@ -61,3 +70,5 @@ Web & Applicações
 
 #### Relacionado
 [dist()](dist_)
+
+

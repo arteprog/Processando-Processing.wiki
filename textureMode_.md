@@ -46,6 +46,8 @@ Parâmetros
 MODE
 either IMAGE or NORMALIZED
 
+
+
 #### Retorno
 
 	
@@ -59,3 +61,5 @@ Application & Web
 #### Relacionado
 
 [texture()](texture_)
+
+

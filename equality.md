@@ -13,6 +13,8 @@ if(a == b) {
 
 ```
 
+
+
 #### Descrição
 Determina se dois valores são equivalentes.
 O operdor de igualdade "==" é diferente do operador de
@@ -27,8 +29,12 @@ valor1 == valor2
 Parâmetros
 valor1
 int, float, char, byte, boolean, String
+
+
 valor2
 int, float, char, byte, boolean, String
+
+
 
 #### Utilização
 
@@ -37,14 +43,19 @@ Web & Applicações
 
 #### Relacionado
 [>_ ](greaterthan)
+
 maior
 [ >= ](greaterthanorequalto)
+
 maior
 ou igual
 [ < ](lessthan)
+
 menor
 [_<= ](lessthanorequalto)
+
 menor ou igual
 [ != ](inequality)
+
 diferente
 <<[](inequality)>>

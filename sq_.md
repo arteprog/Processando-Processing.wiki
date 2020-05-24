@@ -32,6 +32,8 @@ Parâmetros
 valor
 int ou float
 
+
+
 #### Retorno
 
 	
@@ -44,3 +46,5 @@ Web & Applicações
 
 #### Relacionado
 [sqrt()](sqrt_)
+
+

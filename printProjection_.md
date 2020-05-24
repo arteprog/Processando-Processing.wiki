@@ -16,8 +16,11 @@ printProjection();
 
 ```
 
+
+
 #### Descrição
 Imprime a matriz de projeção corrente na jenela de texto.
+
 
 #### Sintaxe
 ```pde
@@ -37,3 +40,5 @@ Web & Applicações
 
 #### Relacionado
 [camera()](camera_)
+
+

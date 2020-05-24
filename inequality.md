@@ -13,6 +13,8 @@ if(a != b) {
 
 ```
 
+
+
 #### Descrição
 Determina se uma
 expressão não é equivalente a outra.
@@ -26,9 +28,13 @@ Parâmetros
 valor1
 int,
 float, char, byte, boolean, String
+
+
 valor2
 int,
 float, char, byte, boolean, String
+
+
 
 #### Utilização
  Web &
@@ -36,14 +42,20 @@ Applicações
 
 #### Relacionado
 [ == ](equality)
+
 igual
-[ ](file:///F:/Software/Processing/Tradu%E7%E3o/www.processing.org/reference/br/inequality)[>_ ](greaterthan)
+[ ](file:///F:/Software/Processing/Tradu%E7%E3o/www.processing.org/reference/br/inequality)
+[>_ ](greaterthan)
+
 maior
 [ >= ](greaterthanorequalto)
+
 maior
 ou igual
 [ < ](lessthan)
+
 menor
 [ <= ](lessthanorequalto)
+
 menor
 ou igual

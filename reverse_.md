@@ -11,6 +11,8 @@ print(sa);  // Imprime "CA MA NY OH "
 
 ```
 
+
+
 #### Descrição
 Inverte a ordem de um array
 
@@ -22,6 +24,8 @@ reverse(array)
 Parâmetros
 array
 boolean[], byte[], char[], int[], float[], or String[]
+
+
 
 #### Retorno
 
@@ -35,3 +39,5 @@ Web & Applicações
 
 #### Relacionado
 [sort()](sort_)
+
+
