@@ -1,4 +1,4 @@
-<i><font color="#666633">Estrutura 2D</font></i>
+<i><font color="#666633">Estrutura da linguagem</font></i>
 
 - [ ()  ](parentheses)
 parênteses
