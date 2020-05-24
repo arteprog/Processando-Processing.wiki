@@ -3,6 +3,12 @@
 ### Wiki para a versão em Português da referência do Processing
 
 #### [index](index)
+- [[index_ext]]
+- [[index_alpha]]
+- [[index_alpha_ext]]
+
+#### Exemplos
+
 - [[screen]]
 - [[draw_]]
 
