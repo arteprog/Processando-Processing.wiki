@@ -2,8 +2,9 @@
 
 ### Wiki para a versão em Português da referência do Processing Java
 
-    Em testes! 
-    Suas edições podem ser desmanchadas pelas primeiras conversões automáticas que estão sendo testadas.
+    *Em testes!* 
+    Suas edições podem ser desmanchadas pelas primeiras conversões automáticas
+    que estão ainda sendo testadas.
 
 ##### Páginas índice
 - [index](index)
