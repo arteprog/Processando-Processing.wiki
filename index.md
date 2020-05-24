@@ -59,6 +59,7 @@ da tela</small>
 retorno</small>
 [ {} ](curlybraces)
 <small>chaves</small>
+
 [cursor()](cursor_)
 <small>configurar
 cursor</small>
@@ -83,6 +84,7 @@ cursor</small>
 [width](width)
 <small>largura
 da tela</small>
+
 *Primitivos*
 [boolean](boolean)
 <small>booleano</small>
@@ -124,6 +126,7 @@ inteiro</small>
 [str()](str_)
 <small>para
 string</small>
+
 *Operadores Relacionais*
 [ != ](inequality)
 <small>diferente</small>
@@ -161,6 +164,7 @@ Lógicos*
 <small>E </small><small>lógico </small>
 [  ||  ](logicalOR)
 <small>OU </small><small>lógico </small>
+
 *Primitivas 2D*
 [arc()](arc_)
 <small>arco</small>
@@ -226,6 +230,7 @@ forma</small>
 vértice
 
 </small>
+
 *Mouse*
 [mouseButton](mouseButton)
 <small>botão
@@ -296,6 +301,7 @@ Bytes</small>
 [loadStrings()](loadStrings_)
 <small>carregar
 Strings</small>
+
 *Área de
 Texto da IDE*
 [print()](print_)
@@ -318,6 +324,7 @@ seq. de quadros</small>
 [saveStrings()](saveStrings_)
 <small>salvar
             *strings*</small>
+
 [popMatrix()](popMatrix_)
 <small>inserir
 matriz da pilha</small>
@@ -331,6 +338,7 @@ matriz da pilha</small>
 escala</small>
 [translate()](translate_)
 <small>translacionar</small>
+
 *Cenário*
 [background()](background_)
 <small>fundo</small>
@@ -369,6 +377,7 @@ alfa </small>
 <small>saturação
 
 </small>
+
 [PImage](PImage)
 <small>tipo
 PImage</small>
@@ -410,6 +419,7 @@ pixels </small>
 [updatePixels()](updatePixels_)
 <small>atualizar
 pixels</small>
+
 [PFont](PFont)
 <small>tipo
 PFont</small>
@@ -441,6 +451,7 @@ tamanho da fonte</small>
 [textWidth()](textWidth_)
 <small>definir
 largura</small>
+
 *Operadores*
 <span style="color: rgb(102, 102, 0);">
 
@@ -514,6 +525,7 @@ pseudo-randômico</small>
 [randomSeed()](randomSeed_)
 <small>semente
 para randômico</small>
+
 [HALF_PI ](HALF_PI)
 <small>PI/2
 = 1.57079...</small>
@@ -523,6 +535,7 @@ para randômico</small>
 [TWO_PI ](TWO_PI)
 <small>2*PI
 = 6.28318...</small>
+
 [PSound](PSound)
 <small>tipo
 PSound</small>
@@ -530,3 +543,4 @@ PSound</small>
 [loadSound()](loadSound_)
 <small>carregar
 som</small>
+

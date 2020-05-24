@@ -65,6 +65,7 @@ da tela</small>
 retorno</small>
 [ {} ](curlybraces)
 <small>chaves</small>
+
 [cursor()](cursor_)
 <small>configurar
 cursor</small>
@@ -89,6 +90,7 @@ cursor</small>
 [width](width)
 <small>largura
 da tela</small>
+
 *Primitivos*
 [boolean](boolean)
 <small>booleano</small>
@@ -188,6 +190,7 @@ string</small>
 [subset()](subset_)
 <small>extrair
 string</small>
+
 *Operadores Relacionais*
 [ != ](inequality)
 <small>diferente</small>
@@ -236,6 +239,7 @@ Lógicos*
 <small>E </small><small>lógico </small>
 [  ||  ](logicalOR)
 <small>OU </small><small>lógico </small>
+
 *Primitivas 2D*
 [arc()](arc_)
 <small>arco</small>
@@ -330,6 +334,7 @@ mapeamento</small>
 vértice
 
 </small>
+
 *Mouse*
 [mouseButton](mouseButton)
 <small>botão
@@ -416,6 +421,7 @@ param</small>
 [status()](status_)
 <small>mostrar
 mensagem</small>
+
 *Área de
 Texto da IDE*
 [print()](print_)
@@ -438,6 +444,7 @@ seq. de quadros</small>
 [saveStrings()](saveStrings_)
 <small>salvar
             *strings*</small>
+
 [applyMatrix()](applyMatrix_)
 <small><font size="-2"><small>aplique matriz</small></font></small>
 [modelX()](modelX_)
@@ -473,6 +480,7 @@ em z</small>
 escala</small>
 [translate()](translate_)
 <small>translacionar</small>
+
 <span style="color: rgb(102, 102, 0);">Luzes</span>
 [ambientLight()](ambientLight_)
 <small>configurar
@@ -528,6 +536,7 @@ câmera</small>
 <span style="color: rgb(102, 102, 0);"></span>[printProjection()](printProjection_)
 <small>imprimir
 projeção</small>
+
 *Cenário*
 [background()](background_)
 <small>fundo</small>
@@ -566,6 +575,7 @@ alfa </small>
 <small>saturação
 
 </small>
+
 [PImage](PImage)
 <small>tipo
 PImage</small>
@@ -607,6 +617,7 @@ pixels </small>
 [updatePixels()](updatePixels_)
 <small>atualizar
 pixels</small>
+
 [PFont](PFont)
 <small>tipo
 PFont</small>
@@ -644,6 +655,7 @@ tamanho da fonte</small>
 [textWidth()](textWidth_)
 <small>definir
 largura</small>
+
 *Operadores*
 <small><small><font size="-1"><small><small><span style="color: rgb(102, 102, 0);">
 
@@ -756,6 +768,7 @@ pseudo-randômico</small></small></font></small></small>
 [randomSeed()](randomSeed_)
 <small><small><font size="-1"><small><small>semente
 para randômico</small></small></font></small></small>
+
 [HALF_PI ](HALF_PI)
 <small>PI/2
 = 1.57079...</small>
@@ -765,6 +778,7 @@ para randômico</small></small></font></small></small>
 [TWO_PI ](TWO_PI)
 <small>2*PI
 = 6.28318...</small>
+
 [PSound](PSound)
 <small>tipo
 PSound</small>
@@ -772,3 +786,4 @@ PSound</small>
 [loadSound()](loadSound_)
 <small>carregar
 som</small>
+

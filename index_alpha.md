@@ -142,6 +142,7 @@ ou array</small></font></small>
 <small><font size="-2"><small>senão</small></font></small>
 [endShape()](endShape_)
 <small><font size="-2"><small>finalizar forma</small></font></small>
+
 [false](false)
 <small><small><font size="-1"><small><small>falso</small></small></font></small></small>
 [fill()](fill_)
@@ -290,6 +291,7 @@ y anterior</small></small></font></small></small>
 <small><small><font size="-1"><small><small>tipo PSound</small></small></font></small></small>
 [pushMatrix()](pushMatrix_)
 <small><small><font size="-1"><small><small>retirar matriz da pilha</small></small></font></small></small>
+
 [quad()](quad_)
 <small><font size="-2"><small>quadrilátero</small></font></small>
 [radians()](radians_)
@@ -403,3 +405,4 @@ largura</small>
 [|
 | ](logicalOR)
 <small><font size="-2"><small>Ou lógico</small></font></small>
+
