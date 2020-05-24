@@ -2,7 +2,7 @@
 
 ## Wiki para a versão em Português da referência do Processing
 
-- [[index]] <- zoado ainda
+- [[index.html]] <- zoado ainda
 - [[screen]]
 - [[draw_]]
 
