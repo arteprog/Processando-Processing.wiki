@@ -1,7 +1,0 @@
-== Outra página ==
-
-=== esta é com .mediawiki ===
-
-- [[Teste página]]
-
-- [[home]]

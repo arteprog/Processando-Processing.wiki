@@ -2,7 +2,7 @@
 
 ## Media wiki é louco
 
-- [[Teste página]]
+- [[screen]]
 
-- [[Outra página]]
+- [[setup]]
 
