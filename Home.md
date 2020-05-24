@@ -2,9 +2,9 @@
 
 ## Wiki para a versão em Português da referência do Processing
 
-- [[setup_]]
-- [[draw_]]
+- [[index]] <- zoado ainda
 - [[screen]]
+- [[draw_]]
 
 ---
 
