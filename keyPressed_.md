@@ -1,6 +1,10 @@
+<img height="40" src="../images/1pix.gif" width="100"/>
+<img height="1" src="../images/1pix.gif" width="20"/>
+<img height="1" src="../images/1pix.gif" width="555"/>
 
 #### Nome
 ### keyPressed()
+<img height="25" src="../images/1pix.gif" width="1"/>
 
 #### Exemplos
 
@@ -23,29 +27,35 @@ void keyPressed()
     value = 0; 
   } 
 } 
+
 ```
 
 #### Descrição
 A função**keyPressed() ** é
 chamada cada vez que uma tecla é pressionada. Como regra geral,
 nada deve ser desenhado no escopo do bloco de**keyPressed().**
+<img height="25" src="../images/1pix.gif" width="1"/>
 
 #### Sintaxe
 ```pde
 void keyPressed() { 
   <font color="#996600">comandos</font>
 }
-            ```
+            
+```
+<img height="25" src="../images/1pix.gif" width="1"/>
 
 #### Retorno
 
 	
 Nenhum
+<img height="25" src="../images/1pix.gif" width="1"/>
 
 #### Utilização
 
 	
 Web & Applicações
+<img height="25" src="../images/1pix.gif" width="1"/>
 
 #### Relacionado
-[keyPressed ](keyPressed.md)[key ](key.md)[keyCode](keyCode.md)[keyReleased() ](keyReleased_.md)
+[keyPressed ](keyPressed)[key ](key)[keyCode](keyCode)[keyReleased() ](keyReleased_)

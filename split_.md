@@ -1,6 +1,10 @@
+<img height="40" src="../images/1pix.gif" width="100"/>
+<img height="1" src="../images/1pix.gif" width="20"/>
+<img height="1" src="../images/1pix.gif" width="555"/>
 
 #### Nome
 ### split()
+<img height="25" src="../images/1pix.gif" width="1"/>
 
 #### Exemplos
 
@@ -8,6 +12,7 @@
 String men = "Putin Yeltsin Gorbachev"; 
 String list[] = split(men); 
 // list[0] é agora Putin, list[1] é agora Yeltsin, ... 
+
 ```
 <hr align="left" noshade="noshade" size="1" width="150"/>
 
@@ -15,6 +20,7 @@ String list[] = split(men);
 String men = "Chernenko,Andropov,Brezhnev"; 
 String list[] = split(men, ','); 
 // list[0] é agora Chernenko, list[1] é agora Andropov, ... 
+
 ```
 <hr align="left" noshade="noshade" size="1" width="150"/>
 
@@ -22,9 +28,11 @@ String list[] = split(men, ',');
 String numbers = "8 67 5 309"; 
 int list[] = int(split(numbers)); 
 // list[0] é agora 8, list[1] é agora 67, ... 
+
 ```
 <<
 ```pde
+
 ```>>
 #### Descrição
 <p style="margin-bottom: 0cm;">Uma
@@ -40,11 +48,14 @@ n.t. form feed) , e o espaço (' '). Para se converter
 uma String em um array de inteiros ou floats, se utilizam as funções
 de conversão de tipos int() e float() para se
 converter o array de Strings (veja exemplo acima).</p>
+<img height="25" src="../images/1pix.gif" width="1"/>
 
 #### Sintaxe
 ```pde
 split(<font color="#996600">str</font>)
-split(<font color="#996600">str</font>, <font color="#996600">delim</font>)```
+split(<font color="#996600">str</font>, <font color="#996600">delim</font>)
+```
+<img height="25" src="../images/1pix.gif" width="1"/>
 Parâmetros
 str
 a string a repartir
@@ -54,11 +65,13 @@ Retorna
 
 	
 String[]
+<img height="25" src="../images/1pix.gif" width="1"/>
 
 #### Utilização
 
 	
 Web & Applicações
+<img height="25" src="../images/1pix.gif" width="1"/>
 
 #### Relacionado
-[join()](join_.md)[](text_.md)
+[join()](join_)[](text_)

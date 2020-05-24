@@ -1,8 +1,13 @@
+<img height="40" src="../images/1pix.gif" width="100"/>
+<img height="1" src="../images/1pix.gif" width="20"/>
+<img height="1" src="../images/1pix.gif" width="555"/>
 
 #### Nome
 ### vertex()
+<img height="25" src="../images/1pix.gif" width="1"/>
 
 #### Exemplos
+<img border="0" height="100" src="media/vertex_.gif" width="100"/>
 
 ```pde
 beginShape(POINTS); 
@@ -11,7 +16,10 @@ vertex(85, 20);
 vertex(85, 75); 
 vertex(30, 75); 
 endShape(); 
+
 ```
+<img height="25" src="../images/1pix.gif" width="1"/>
+<img border="0" height="100" src="media/vertex_3.gif" width="100"/>
 
 ```pde
 // O desenho de vértices em 3D requer P3D
@@ -23,7 +31,10 @@ vertex(85, 20, -50);
 vertex(85, 75, -50); 
 vertex(30, 75, -50); 
 endShape(); 
+
 ```
+<img height="25" src="../images/1pix.gif" width="1"/>
+<img border="0" height="100" src="media/vertex_2.gif" width="100"/>
 
 ```pde
 noStroke(); 
@@ -39,7 +50,9 @@ vertex(80, 5, 100, 0);
 vertex(95, 90, 100, 100); 
 vertex(40, 95, 0, 100); 
 endShape(); 
+
 ```
+<img height="25" src="../images/1pix.gif" width="1"/>
 
 #### Descrição
 Todos as formas são construídas pela conexão de uma série de vértices.**vertex() ** é
@@ -53,6 +66,7 @@ uma textura sobre uma forma geométrica. A função**texture() ** decalra a tex
 são especificadas em relação ao tamanho da imagem
 em pixels, mas esta relação pode ser modificada
 através da função**textureMode()**.
+<img height="25" src="../images/1pix.gif" width="1"/>
 
 #### Sintaxe
 ```pde
@@ -60,7 +74,9 @@ vertex(<font color="#996600">x</font>, <font color="#996600">y</font>);
 vertex(<font color="#996600">x</font>, <font color="#996600">y</font>, <font color="#996600">z</font>); 
 vertex(<font color="#996600">x</font>, <font color="#996600">y</font>, <font color="#996600">u</font>, <font color="#996600">v</font>); 
 vertex(<font color="#996600">x</font>, <font color="#996600">y</font>, <font color="#996600">z</font>, <font color="#996600">u</font>, <font color="#996600">v</font>); 
+
 ```
+<img height="25" src="../images/1pix.gif" width="1"/>
 Parâmetros
 x
 int ou float: coordenada-x do vértice
@@ -72,16 +88,19 @@ u
 int ou float: coordenada horizontal da textura de mapeamento
 v
 int ou float: coordenada vertica da textura de mapeamento
+<img height="25" src="../images/1pix.gif" width="1"/>
 
 #### Retorno
 
 	
 Nenhum
+<img height="25" src="../images/1pix.gif" width="1"/>
 
 #### Utilização
 
 	
 Application & Web
+<img height="25" src="../images/1pix.gif" width="1"/>
 
 #### Relacionado
-[beginShape()](beginShape_.md)[endShape()](endShape_.md)[bezierVertex()](bezierVertex_.md)[curveVertex()](curveVertex_.md)[texture()](texture_.md)
+[beginShape()](beginShape_)[endShape()](endShape_)[bezierVertex()](bezierVertex_)[curveVertex()](curveVertex_)[texture()](texture_)

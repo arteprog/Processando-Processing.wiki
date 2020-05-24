@@ -1,6 +1,10 @@
+<img height="40" src="../images/1pix.gif" width="100"/>
+<img height="1" src="../images/1pix.gif" width="20"/>
+<img height="1" src="../images/1pix.gif" width="555"/>
 
 #### Nome
 ### << (deslocamento à esquerda)
+<img height="25" src="../images/1pix.gif" width="1"/>
 
 #### Exemplos
 
@@ -13,6 +17,7 @@ int o = 2 << 3;   // Em binário: 10 à 10000
 println(o);  // Imprime "16" 
 int p = 13 << 1;  // Em binário: 1101 à 11010 
 println(p);  // Imprime "26" 
+
 ```
 <hr align="left" noshade="noshade" size="1" width="150"/>
 
@@ -30,6 +35,7 @@ g = g << 8;   // Binário: 00000000000000001100110000000000
 color argb = a | r | g | b; 
 fill(argb); 
 rect(30, 20, 55, 55); 
+
 ```
 
 #### Descrição
@@ -43,21 +49,26 @@ rápidas, ou para agregar um grupo de números em um
 número maior. O deslocamento à esquerda trabalha apenas
 com números inteiros, ou os números serão
 primeiramente convertidos para inteiro, como um byte ou char.
+<img height="25" src="../images/1pix.gif" width="1"/>
 
 #### Sintaxe
 ```pde
 <font color="#996600">valor</font> << <font color="#996600">n</font>
-            ```
+            
+```
+<img height="25" src="../images/1pix.gif" width="1"/>
 Parâmetros
 valor
 int: o número a deslocar
 n
 int: o número de lugares a deslocar à esquerda
+<img height="25" src="../images/1pix.gif" width="1"/>
 
 #### Utilização
 
 	
 Web & Applicações
+<img height="25" src="../images/1pix.gif" width="1"/>
 
 #### Relacionado
-[>> (deslocamento à direita)](rightshift.md)
+[>> (deslocamento à direita)](rightshift)

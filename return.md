@@ -1,6 +1,10 @@
+<img height="40" src="../images/1pix.gif" width="100"/>
+<img height="1" src="../images/1pix.gif" width="20"/>
+<img height="1" src="../images/1pix.gif" width="555"/>
 
 #### Nome
 ### return
+<img height="25" src="../images/1pix.gif" width="1"/>
 
 #### Exemplos
 
@@ -16,6 +20,7 @@ int timestwo(int dVal) {
   dVal = dVal * 2; 
   return dVal; 
 } 
+
 ```
 <hr align="left" noshade="noshade" size="1" width="150"/>
 
@@ -34,6 +39,7 @@ int[] timestwo(int[] dVals) {
   } 
   return dVals; 
 } 
+
 ```
 <hr align="left" noshade="noshade" size="1" width="150"/>
 
@@ -47,6 +53,7 @@ void draw() {
   line(0, height, width, 0); 
 } 
  
+
 ```
 
 #### Descrição
@@ -58,6 +65,7 @@ Funções declaradas com**void **não podem retornar valores e não podem inclui
 pode ser usada para  sair de uma função, e
 consequentemente não permitindo que o program leia e execute os
 comandos restantes nela contidos (veja o terceiro exemplo acima).
+<img height="25" src="../images/1pix.gif" width="1"/>
 
 #### Sintaxe
 ```pde
@@ -65,7 +73,9 @@ comandos restantes nela contidos (veja o terceiro exemplo acima).
   <font color="#996600">comandos</font>
   return <font color="#996600">valorvalue</font>
 }
-            ```
+            
+```
+<img height="25" src="../images/1pix.gif" width="1"/>
 Parâmetros
 tipo
 boolean, byte, char, int, float, String, boolean[], byte[], char[], int[], float[], String[]
@@ -75,8 +85,10 @@ comandos
 qualquer comando válido
 valor
 deve ser do mesmo tipo de dados que o parâmtro "tipo"
+<img height="25" src="../images/1pix.gif" width="1"/>
 
 #### Utilização
 
 	
 Web & Applicações
+<img height="25" src="../images/1pix.gif" width="1"/>

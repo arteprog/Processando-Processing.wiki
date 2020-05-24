@@ -1,6 +1,10 @@
+<img height="40" src="../images/1pix.gif" width="100"/>
+<img height="1" src="../images/1pix.gif" width="20"/>
+<img height="1" src="../images/1pix.gif" width="555"/>
 
 #### Nome
 ### screenX()
+<img height="25" src="../images/1pix.gif" width="1"/>
 
 #### Exemplos
 
@@ -32,17 +36,21 @@ void draw() {
   float theX = screenX(x, y, z); 
   line(theX, 0, 0, theX, height, 0);    
 }  
+
 ```
 
 #### Descrição
 Recebe uma posição
 tri-diemensional X,Y,Z e retorna o valor x de onde ela iria
 aparecer em uma tela (bi-dimensional).
+<img height="25" src="../images/1pix.gif" width="1"/>
 
 #### Sintaxe
 ```pde
 screenX(<font color="#996600">x</font>, <font color="#996600">y</font>, <font color="#996600">z</font>)
+
 ```
+<img height="25" src="../images/1pix.gif" width="1"/>
 Parâmetros
 x
 int ou float: coordenada 3D x a ser mapeada
@@ -50,16 +58,19 @@ y
 int ou float: coordenada 3D y a ser mapeada
 z
 int ou float: coordenada 3D x a ser mapeada
+<img height="25" src="../images/1pix.gif" width="1"/>
 
 #### Retorno
 
 	
 float
+<img height="25" src="../images/1pix.gif" width="1"/>
 
 #### Utilização
 
 	
 Web & Applicações
+<img height="25" src="../images/1pix.gif" width="1"/>
 
 #### Relacionado
-[screenY()](screenY_.md)[screenZ()](screenZ_.md)
+[screenY()](screenY_)[screenZ()](screenZ_)

@@ -1,6 +1,10 @@
+<img height="40" src="../images/1pix.gif" width="100"/>
+<img height="1" src="../images/1pix.gif" width="20"/>
+<img height="1" src="../images/1pix.gif" width="555"/>
 
 #### Nome
 ### delay()
+<img height="25" src="../images/1pix.gif" width="1"/>
 
 #### Exemplos
 
@@ -15,6 +19,7 @@ void draw() {
   } 
   delay(250);  // Atrasa um programa por 250 milisegundos
 } 
+
 ```
 
 #### Descrição
@@ -25,21 +30,27 @@ a execução do progrma por três segundos. A
 função causa uma parada no programa assim que é
 chamada, exceto na primeira vez em que estiver
 executando função** draw()**,** **quando parará o programa apenas após o laço ter sido completado.
+<img height="25" src="../images/1pix.gif" width="1"/>
 
 #### Sintaxe
 ```pde
 delay(<font color="#996600">milisegundos</font>)
+
 ```
+<img height="25" src="../images/1pix.gif" width="1"/>
 Parâmetros
 milisegundos
 int: espesificado como milisegundo (há 1000 ms em 1 segundo)
+<img height="25" src="../images/1pix.gif" width="1"/>
 
 #### Retorno
 
 	
 Nenhum
+<img height="25" src="../images/1pix.gif" width="1"/>
 
 #### Utilização
 
 	
 Web & Applicações
+<img height="25" src="../images/1pix.gif" width="1"/>

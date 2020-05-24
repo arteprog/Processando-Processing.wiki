@@ -1,6 +1,10 @@
+<img height="40" src="../images/1pix.gif" width="100"/>
+<img height="1" src="../images/1pix.gif" width="20"/>
+<img height="1" src="../images/1pix.gif" width="555"/>
 
 #### Nome
 ### byte
+<img height="25" src="../images/1pix.gif" width="1"/>
 
 #### Exemplos
 
@@ -10,6 +14,7 @@ a = 23;         // Atribui a "a" o valor 23
 byte b = -128;  // Declara a variável "b" e atribui a ela o valor -128
 byte c = a + b; // declara a variável "c"e atribui a ela o valor 
                 // resultante da soma de "a" com "b" 
+
 ```
 
 #### Descrição
@@ -25,22 +30,27 @@ que expressa seu tipo de dados. Usos subseqüentes desta
 variável não devem fazer refer6encia ao seu tipo de dados
 porque irá paracer para o Processing  que a variável
 está sendo declarada novamente.
+<img height="25" src="../images/1pix.gif" width="1"/>
 
 #### Sintaxe
 ```pde
 byte <font color="#996600">var</font>
 byte <font color="#996600">var</font> = <font color="#996600">valor</font>
-            ```
+            
+```
+<img height="25" src="../images/1pix.gif" width="1"/>
 Parâmetros
 var
 nome de variável que faz referência a valor de tipo byte
 valor
 um número entre -128 e 127
+<img height="25" src="../images/1pix.gif" width="1"/>
 
 #### Utilização
 
 	
 Web & Applicações
+<img height="25" src="../images/1pix.gif" width="1"/>
 
 #### Relacionado
-[int](int.md)[float](float.md)[boolean](boolean.md)
+[int](int)[float](float)[boolean](boolean)

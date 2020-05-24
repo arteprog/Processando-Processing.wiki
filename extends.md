@@ -1,6 +1,10 @@
+<img height="40" src="../images/1pix.gif" width="100"/>
+<img height="1" src="../images/1pix.gif" width="20"/>
+<img height="1" src="../images/1pix.gif" width="555"/>
 
 #### Nome
 ### extends
+<img height="25" src="../images/1pix.gif" width="1"/>
 
 #### Exemplos
 
@@ -34,6 +38,7 @@ class DrawDot extends Dot {
   } 
 } 
  
+
 ```
 
 #### Descrição
@@ -41,13 +46,17 @@ permite a uma nova classe*herdar*
 os métodos e campos(dados membro) de uma classe existente.
  Ao escrever o código, se coloca o nome da nova classe,,
 seguido da palavra chave**extends**, e do nome da*classe de base.* O conceito de herança é um do princípios fundamentais a programação orientada a objetos.
+<img height="25" src="../images/1pix.gif" width="1"/>
 
 #### Sintaxe
 ```pde
 extends
+
 ```
+<img height="25" src="../images/1pix.gif" width="1"/>
 
 #### Utilização
 
 	
 Web & Applicações
+<img height="25" src="../images/1pix.gif" width="1"/>

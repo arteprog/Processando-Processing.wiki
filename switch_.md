@@ -1,6 +1,10 @@
+<img height="40" src="../images/1pix.gif" width="100"/>
+<img height="1" src="../images/1pix.gif" width="20"/>
+<img height="1" src="../images/1pix.gif" width="555"/>
 
 #### Nome
 ### switch()
+<img height="25" src="../images/1pix.gif" width="1"/>
 
 #### Exemplos
 
@@ -15,6 +19,7 @@ switch(num) {
     println("Um");  // Imprime "Um" 
     break; 
 } 
+
 ```
 <hr align="left" noshade="noshade" size="1" width="150"/>
 
@@ -32,6 +37,7 @@ switch(letter) {
     println("Nenhum");   // não beterem com o parâmentro do switch
     break; 
 } 
+
 ```
 <hr align="left" noshade="noshade" size="1" width="150"/>
 
@@ -51,6 +57,7 @@ switch(letra) {
     println("Bravo");  // Imprime "Bravo" 
     break; 
 } 
+
 ```
 
 #### Descrição
@@ -63,6 +70,7 @@ demais comandos no switch são executados exceto quando a
 execução for redirecionalda por um comando**break.**
 Apenas dados primitivos que podem ser convertidos para um inteiro
 (byte, char, and int) podem ser utilizados com parâmetro**expressão. ** O caso padrão (*default*) é opcional.
+<img height="25" src="../images/1pix.gif" width="1"/>
 
 #### Sintaxe
 ```pde
@@ -75,7 +83,9 @@ switch(<font color="#996600">expressão</font>)
   default:             // "
      <font color="#996600">statements</font>        // "
 }
+
 ```
+<img height="25" src="../images/1pix.gif" width="1"/>
 Parâmetros
 expressão
 byte, char, or int
@@ -83,11 +93,13 @@ rotulo
 byte, char, or int
 comandos
 um ou mais comando a executar
+<img height="25" src="../images/1pix.gif" width="1"/>
 
 #### Utilização
 
 	
 Web & Applicações
+<img height="25" src="../images/1pix.gif" width="1"/>
 
 #### Relacionado
-[case](case.md)[default](default.md)[break](break.md)[if()](if_.md)[else](else.md)
+[case](case)[default](default)[break](break)[if()](if_)[else](else)

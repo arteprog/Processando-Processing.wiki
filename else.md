@@ -1,8 +1,13 @@
+<img height="40" src="../images/1pix.gif" width="100"/>
+<img height="1" src="../images/1pix.gif" width="20"/>
+<img height="1" src="../images/1pix.gif" width="555"/>
 
 #### Nome
 ### else
+<img height="25" src="../images/1pix.gif" width="1"/>
 
 #### Exemplos
+<img border="0" height="100" src="media/else.gif" width="100"/>
 
 ```pde
 for(int i = 5; i < 95; i += 5) { 
@@ -12,7 +17,10 @@ for(int i = 5; i < 95; i += 5) {
     line( 20, i, 90, i ); 
   } 
 } 
+
 ```
+<img height="25" src="../images/1pix.gif" width="1"/>
+<img border="0" height="100" src="media/else2.gif" width="100"/>
 
 ```pde
 for(int i = 5; i < 95; i += 5) { 
@@ -24,13 +32,16 @@ for(int i = 5; i < 95; i += 5) {
     line( 0, i, 100, i ); 
   } 
 } 
+
 ```
+<img height="25" src="../images/1pix.gif" width="1"/>
 
 #### Descrição
 Estende a estrutura de controle**if()**,
 permitindo a execução do programa escolher entre dois ou
 mais blocos de código.  Especifica um bloco de
 código a ser executado nos casos em que a expressão no**if()** for falsa.
+<img height="25" src="../images/1pix.gif" width="1"/>
 
 #### Sintaxe
 ```pde
@@ -47,18 +58,21 @@ if(<font color="#996600">expressão</font>) {
 } else { 
   <font color="#996600">comandos</font> 
 }
+
 ```
+<img height="25" src="../images/1pix.gif" width="1"/>
 Parâmetros
 expressão
 qualquer expressão que possa ser avaliada como verdadeira ou falsa
 comandos
 um ou mais comandos a executar
+<img height="25" src="../images/1pix.gif" width="1"/>
 
 #### Utilização
 
-
+	
 Web & Applicações
+<img height="25" src="../images/1pix.gif" width="1"/>
 
 #### Relacionado
-
-[if()](if_.md)
+[if()](if_)

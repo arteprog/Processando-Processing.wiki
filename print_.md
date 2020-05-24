@@ -1,6 +1,10 @@
+<img height="40" src="../images/1pix.gif" width="100"/>
+<img height="1" src="../images/1pix.gif" width="20"/>
+<img height="1" src="../images/1pix.gif" width="555"/>
 
 #### Nome
 ### print()
+<img height="25" src="../images/1pix.gif" width="1"/>
 
 #### Exemplos
 
@@ -14,6 +18,7 @@ println(s);
  
 // The above code prints: 
 // begin- f is 0.3 and i is 1024 -end 
+
 ```
 <hr align="left" noshade="noshade" size="1" width="150"/>
 
@@ -23,6 +28,7 @@ print(f);
  
 // The above code prints: 
 // 0.3 0.4 0.5 
+
 ```
 
 #### Descrição
@@ -41,19 +47,24 @@ ambiete Processing. Isto é de ajuda para se  visualizar
 função só pode imprimeir arraus 1D, mas pode
 testar se o conteúdo de uma array de mais de duas
 dimensões é nulo ou não nulo.
+<img height="25" src="../images/1pix.gif" width="1"/>
 
 #### Sintaxe
 ```pde
 print(<font color="#996600">data</font>)
+
 ```
+<img height="25" src="../images/1pix.gif" width="1"/>
 Parâmetros
 data
 boolean, byte, char, color, int, float, String, boolean[], byte[], char[], color[], int[], float[], ou String[]
+<img height="25" src="../images/1pix.gif" width="1"/>
 
 #### Utilização
 
 	
 IDE
+<img height="25" src="../images/1pix.gif" width="1"/>
 
 #### Relacionado
-[println()](println_.md)
+[println()](println_)

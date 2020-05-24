@@ -1,6 +1,10 @@
+<img height="40" src="../images/1pix.gif" width="100"/>
+<img height="1" src="../images/1pix.gif" width="20"/>
+<img height="1" src="../images/1pix.gif" width="555"/>
 
 #### Nome
 ### | (bitwise OR)
+<img height="25" src="../images/1pix.gif" width="1"/>
 
 #### Exemplos
 
@@ -9,6 +13,7 @@ int a = 205;   // In Binário: 11001101
 int b = 45;    // In Binário: 00101101 
 int c = a | b; // In Binário: 11101101 
 println(c);    // Imprime "237", o equivalente decimal de 11101101 
+
 ```
 <hr align="left" noshade="noshade" size="1" width="150"/>
 
@@ -21,6 +26,7 @@ int b = 51;          // Binário: 00000000000000000000000000110011
 color argb = a | r | g | b; 
 fill(argb); 
 rect(30, 20, 55, 55); 
+
 ```
 
 #### Descrição
@@ -33,24 +39,30 @@ binária dos números.```pde
   11010110  // 214
 & 01011100  // 92
   --------
-  11011110  // 222```
+  11011110  // 222
+```
 
             Para se ver a representação binária de um número, utilizar a função**Binário()** em conjunto com**println()**.
+<img height="25" src="../images/1pix.gif" width="1"/>
 
 #### Sintaxe
 ```pde
 <font color="#996600">valor</font> | <font color="#996600">valor2</font>
-            ```
+            
+```
+<img height="25" src="../images/1pix.gif" width="1"/>
 Parâmetros
 valor1
 int, char, byte
 valor2
 int, char, byte
+<img height="25" src="../images/1pix.gif" width="1"/>
 
 #### Utilização
 
 	
 Web & Applicações
+<img height="25" src="../images/1pix.gif" width="1"/>
 
 #### Relacionado
-[& (bitwise AND)](bitwiseAND.md)[Binário()](binary_.md)
+[& (bitwise AND)](bitwiseAND)[Binário()](binary_)

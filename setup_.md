@@ -1,6 +1,10 @@
+<img height="40" src="../images/1pix.gif" width="100"/>
+<img height="1" src="../images/1pix.gif" width="20"/>
+<img height="1" src="../images/1pix.gif" width="555"/>
 
 #### Nome
 ### setup()
+<img height="25" src="../images/1pix.gif" width="1"/>
 
 #### Exemplos
 
@@ -17,6 +21,7 @@ int a = 0;
 void draw() { 
   rect(a++%width, 10, 2, 80); 
 } 
+
 ```
 
 #### Descrição
@@ -31,20 +36,25 @@ ande que**draw() **comece a ser executada.  Variáveis declaradas no escopo de*
 void setup() {
   <font color="#996600">comandos</font>
 }
-            ```
+            
+```
+<img height="25" src="../images/1pix.gif" width="1"/>
 Parâmetros
 comandos
 quaisquer comandos válidos
+<img height="25" src="../images/1pix.gif" width="1"/>
 
 #### Retorno
 
 	
 Nenhum
+<img height="25" src="../images/1pix.gif" width="1"/>
 
 #### Utilização
 
 	
 Web & Applicações
+<img height="25" src="../images/1pix.gif" width="1"/>
 
 #### Relacionado
-[loop()](loop_.md)[size()](size_.md)
+[loop()](loop_)[size()](size_)

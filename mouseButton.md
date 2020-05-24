@@ -1,6 +1,10 @@
+<img height="40" src="../images/1pix.gif" width="100"/>
+<img height="1" src="../images/1pix.gif" width="20"/>
+<img height="1" src="../images/1pix.gif" width="555"/>
 
 #### Nome
 ### mouseButton
+<img height="25" src="../images/1pix.gif" width="1"/>
 
 #### Exemplos
 
@@ -18,6 +22,7 @@ void draw() {
   } 
   rect(25, 25, 50, 50); 
 } 
+
 ```
 <hr align="left" noshade="noshade" size="1" width="150"/>
 
@@ -38,6 +43,7 @@ void mousePressed() {
     fill(126); 
   } 
 } 
+
 ```
 
 #### Descrição
@@ -45,11 +51,13 @@ Processing rastreia automaticamente se o
 botão do mouse é pressionando, assim como qual
 botão é pressionando. O valor da variável de
 sistema**mouseButton** pode ser um entre**LEFT**,**RIGHT**, ou**CENTER**, dependendo de qual botão foi pressionado.
+<img height="25" src="../images/1pix.gif" width="1"/>
 
 #### Utilização
 
 	
 Web & Applicações
+<img height="25" src="../images/1pix.gif" width="1"/>
 
 #### Relacionado
-[mouseX](mouseX.md)[mouseY](mouseY.md)[mousePressed()](mousePressed_.md)[mouseReleased()](mouseReleased_.md)[mouseMoved()](mouseMoved_.md)[mouseDragged()](mouseDragged_.md)
+[mouseX](mouseX)[mouseY](mouseY)[mousePressed()](mousePressed_)[mouseReleased()](mouseReleased_)[mouseMoved()](mouseMoved_)[mouseDragged()](mouseDragged_)
