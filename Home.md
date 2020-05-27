@@ -13,7 +13,8 @@
 
 ##### Algumas páginas exemplo
 
-- [[screen]]
+- [[screen]] <- deprecada, não tem na v3.0
+- [[screenWidth]] <- faltando, precisa olhar na v3.0
 - [[draw_]]
 
 
